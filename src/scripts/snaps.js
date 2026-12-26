@@ -1,7 +1,7 @@
 import { adoptMasonryGridLanesStyles, defineMasonryGridLanes } from '@schalkneethling/masonry-gridlanes-wc'
 import { navigate } from 'astro:transitions/client'
 
-const SNAPS_PROXY_URL = 'https://spren-immichgrabber.val.run/'
+const SNAPS_PROXY_URL = '	https://immich-grabber.crawl-ae.tissue.dev/'
 const TAILSCALE_ISSUE_URL = 'https://github.com/tailscale/tailscale/issues/11849'
 const SNAPS_TIMEOUT_MS = 6000
 

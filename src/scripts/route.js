@@ -161,7 +161,7 @@ function fetchCounts() {
     .then((d) => applyCount('coding', d?.public_repos))
     .catch(() => applyCount('coding', null))
 
-  fetch('https://spren-dribbleshotsgrabber.val.run/')
+  fetch('https://dribbble-shots-grabber.crawl-ae.tissue.dev/')
     .then((r) => (r.ok ? r.json() : null))
     .then((d) => applyCount('design', d?.shots_count))
     .catch(() => applyCount('design', null))
@@ -174,3 +174,4 @@ applyInitialScrolled()
 setHeaderSettled()
 fetchCounts()
 window.addEventListener('resize', syncHeaderHeight)
+
