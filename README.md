@@ -1,4 +1,4 @@
-[**forever a work in progress**](joshuasoong.studio)
+[**forever a work in progress**](https://joshuasoong.studio)
 
 [![Components](https://skillicons.dev/icons?i=html,css,astro,bun)](https://skillicons.dev)
 
